@@ -1,0 +1,65 @@
+* {
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    scroll-behavior: smooth;
+}
+
+/* Navbar */
+.navbar {
+    background: rgba(11, 44, 77, 0.85);
+    backdrop-filter: blur(6px);
+    transition: background 0.3s ease;
+}
+
+.navbar.scrolled {
+    background: #0b2c4d;
+}
+
+/* Hero */
+.hero-section {
+    height: 100vh;
+    background: linear-gradient(
+        rgba(11,44,77,0.85),
+        rgba(11,44,77,0.85)
+    ),
+    url('https://images.unsplash.com/photo-1529107386315-e1a2ed48a620');
+    background-size: cover;
+    background-position: center;
+}
+
+/* Card */
+.card {
+    border: none;
+    border-radius: 15px;
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 20px 35px rgba(0,0,0,0.15);
+}
+
+.card i {
+    font-size: 40px;
+    color: #0b2c4d;
+}
+
+/* Isu */
+#isu {
+    background: linear-gradient(135deg, #0b2c4d, #081f35);
+}
+
+.list-group-item {
+    background: transparent;
+    color: white;
+    border: none;
+    padding: 15px;
+}
+
+/* Footer */
+footer {
+    background: #0b2c4d;
+    font-size: 14px;
+}

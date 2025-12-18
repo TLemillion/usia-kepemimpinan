@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Batas Usia Capres & Cawapres</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top shadow">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#">HUKUM </a>
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#hero">Beranda</a></li>
+                <li class="nav-item"><a class="nav-link" href="#materi">Materi</a></li>
+                <li class="nav-item"><a class="nav-link" href="#isu">Isu Hukum</a></li>
+                <li class="nav-item"><a class="nav-link" href="#kesimpulan">Kesimpulan</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero -->
+<section id="hero" class="hero-section d-flex align-items-center">
+    <div class="container text-center text-white">
+        <h1 class="fw-bold display-5" data-aos="fade-up">
+            Batas Usia Pencalonan<br>Presiden & Wakil Presiden
+        </h1>
+        <p class="lead mt-3" data-aos="fade-up" data-aos-delay="200">
+            Perspektif Hukum Tata Negara dan Putusan Mahkamah Konstitusi
+        </p>
+        <button class="btn btn-warning btn-lg mt-4" onclick="scrollMateri()" data-aos="zoom-in" data-aos-delay="400">
+            Pelajari Materi
+        </button>
+    </div>
+</section>
+
+<!-- Materi -->
+<section id="materi" class="py-5">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="fw-bold" data-aos="fade-up">Gambaran Umum</h2>
+            <p class="text-muted" data-aos="fade-up" data-aos-delay="150">
+                Ringkasan materi hukum tanpa menyalin keseluruhan sumber
+            </p>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-md-4" data-aos="fade-up">
+                <div class="card h-100 text-center shadow-sm">
+                    <div class="card-body">
+                        <i class="bi bi-journal-text"></i>
+                        <h5 class="card-title mt-3">Dasar Hukum</h5>
+                        <p class="card-text">
+                            Ketentuan batas usia pencalonan Presiden dan Wakil Presiden
+                            diatur dalam Undang-Undang Pemilu dan diuji melalui
+                            kewenangan Mahkamah Konstitusi.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4" data-aos="fade-up" data-aos-delay="150">
+                <div class="card h-100 text-center shadow-sm">
+                    <div class="card-body">
+                        <i class="bi bi-balance-scale"></i>
+                        <h5 class="card-title mt-3">Putusan MK</h5>
+                        <p class="card-text">
+                            Mahkamah Konstitusi menilai bahwa usia tidak menjadi
+                            satu-satunya tolok ukur, melainkan juga mempertimbangkan
+                            pengalaman dan kapasitas kepemimpinan.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+                <div class="card h-100 text-center shadow-sm">
+                    <div class="card-body">
+                        <i class="bi bi-people-fill"></i>
+                        <h5 class="card-title mt-3">Demokrasi</h5>
+                        <p class="card-text">
+                            Putusan tersebut membuka ruang partisipasi generasi muda
+                            dalam kontestasi politik nasional dengan tetap
+                            memperhatikan prinsip konstitusional.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Isu -->
+<section id="isu" class="py-5 text-white">
+    <div class="container">
+        <div class="text-center mb-4">
+            <h2 class="fw-bold" data-aos="fade-up">Isu & Kontroversi</h2>
+        </div>
+
+        <div class="row justify-content-center">
+            <div class="col-md-8">
+                <ul class="list-group list-group-flush">
+                    <li class="list-group-item" data-aos="fade-right">Perubahan tafsir batas usia minimal</li>
+                    <li class="list-group-item" data-aos="fade-right" data-aos-delay="100">Dugaan politisasi hukum</li>
+                    <li class="list-group-item" data-aos="fade-right" data-aos-delay="200">Netralitas Mahkamah Konstitusi</li>
+                    <li class="list-group-item" data-aos="fade-right" data-aos-delay="300">Keadilan konstitusional bagi generasi muda</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Kesimpulan -->
+<section id="kesimpulan" class="py-5">
+    <div class="container">
+        <div class="text-center mb-4">
+            <h2 class="fw-bold" data-aos="fade-up">Kesimpulan</h2>
+        </div>
+        <p class="text-center mx-auto" style="max-width: 850px;" data-aos="fade-up" data-aos-delay="150">
+            Batas usia pencalonan Presiden dan Wakil Presiden tidak hanya
+            menyangkut aspek usia semata, tetapi juga mencakup prinsip keadilan,
+            pengalaman, serta kapasitas kepemimpinan. Oleh karena itu, hukum
+            tata negara harus menjaga keseimbangan antara kepastian hukum,
+            demokrasi, dan etika konstitusional.
+        </p>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="text-center text-white py-3">
+    <p class="mb-0">© 2025 | Landing Page Hukum Tata Negara</p>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- AOS -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+    AOS.init({ duration: 1000, once: true });
+</script>
+
+<!-- Custom JS -->
+<script src="script.js"></script>
+</body>
+</html>
