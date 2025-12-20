@@ -1,15 +1,22 @@
-// Scroll ke Materi
-function scrollMateri() {
-    document.getElementById("materi").scrollIntoView({
-        behavior: "smooth"
-    });
-}
-
-// Highlight isu saat hover / klik
+// Jalankan setelah DOM siap
 document.addEventListener("DOMContentLoaded", () => {
+
+    // Scroll ke Materi
+    window.scrollMateri = function () {
+        const materiSection = document.getElementById("materi");
+        if (materiSection) {
+            materiSection.scrollIntoView({
+                behavior: "smooth"
+            });
+        }
+    };
+
+    // Highlight isu saat hover & klik
     const isuItems = document.querySelectorAll(".isu-item");
 
     isuItems.forEach(item => {
+
+        // Hover
         item.addEventListener("mouseenter", () => {
             item.classList.add("active");
         });
@@ -18,19 +25,17 @@ document.addEventListener("DOMContentLoaded", () => {
             item.classList.remove("active");
         });
 
+        // Klik (aktif permanen)
         item.addEventListener("click", () => {
             isuItems.forEach(i => i.classList.remove("active"));
             item.classList.add("active");
         });
     });
-});
-AOS.init({
-    duration: 1000,
-    once: true
-});
 
-function scrollMateri() {
-    document.getElementById("materi").scrollIntoView({
-        behavior: "smooth"
+    // Inisialisasi AOS
+    AOS.init({
+        duration: 1000,
+        once: true
     });
-}
+
+});
