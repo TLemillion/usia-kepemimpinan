@@ -88,11 +88,37 @@ body {
     font-weight: 600;
 }
 
-.footer-section {
-    background: linear-gradient(135deg, #0b2c4d, #081f35);
+.footer-info {
+    margin-top: 30px;
 }
 
-.footer-bottom {
-    background: rgba(0, 0, 0, 0.25);
+.footer-card {
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 18px;
+    padding: 25px 20px;
+    text-align: center;
+    height: 100%;
+    transition: 0.3s;
+}
+
+.footer-card:hover {
+    background: rgba(255, 255, 255, 0.15);
+    transform: translateY(-6px);
+}
+
+.footer-card i {
+    font-size: 32px;
+    color: #ffc107;
+    margin-bottom: 12px;
+}
+
+.footer-card h6 {
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.footer-card p {
     font-size: 14px;
+    margin: 0;
+    color: #e0e0e0;
 }
