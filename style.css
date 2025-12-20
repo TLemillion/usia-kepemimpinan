@@ -62,30 +62,11 @@ body {
 }
 
 .isu-item img {
-    width: 150px;
-    height: 150px;
+    width: 120px;
+    height: 120px;
     object-fit: cover;
     border-radius: 50%;
     border: 3px solid #ffc107;
-}
-
-.isu-item p {
-    margin: 0;
-    font-size: 16px;
-    font-weight: 500;
-}
-
-.isu-item.active {
-    transform: translateX(8px);
-}
-
-.isu-item.active img {
-    border-color: #fff;
-    box-shadow: 0 0 0 4px rgba(255, 193, 7, 0.5);
-}
-
-.isu-item.active p {
-    font-weight: 600;
 }
 
 footer {
