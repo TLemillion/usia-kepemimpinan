@@ -7,12 +7,12 @@ body {
 }
 
 .navbar {
-    background: rgba(11, 44, 77, 0.95);
+    background: rgba(11, 44, 77, 0.9);
 }
 
 .hero-section {
     height: 100vh;
-    background: linear-gradient(rgba(11,44,77,.85), rgba(11,44,77,.85)),
+    background: linear-gradient(rgba(11, 44, 77, 0.85), rgba(11, 44, 77, 0.85)),
         url('https://images.unsplash.com/photo-1529107386315-e1a2ed48a620');
     background-size: cover;
     background-position: center;
@@ -21,12 +21,12 @@ body {
 .materi-card {
     border-radius: 18px;
     overflow: hidden;
-    box-shadow: 0 15px 30px rgba(0,0,0,.1);
-    transition: .3s;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
 }
 
 .materi-card:hover {
-    transform: translateY(-10px);
+    transform: translateY(-12px);
 }
 
 .materi-card img {
@@ -39,31 +39,56 @@ body {
     padding: 25px;
 }
 
+.materi-content h5 {
+    color: #0b2c4d;
+    font-weight: 600;
+}
+
 .isu-section {
     background: linear-gradient(135deg, #0b2c4d, #081f35);
 }
 
 .isu-item {
-    background: rgba(255,255,255,.1);
+    background: rgba(255, 255, 255, 0.08);
     padding: 15px 20px;
     border-radius: 50px;
     gap: 15px;
-    transition: .3s;
+    transition: 0.3s;
+}
+
+.isu-item:hover {
+    background: rgba(255, 255, 255, 0.15);
+    transform: translateY(-4px);
 }
 
 .isu-item img {
-    width: 100px;
-    height: 100px;
-    border-radius: 50%;
+    width: 150px;
+    height: 150px;
     object-fit: cover;
+    border-radius: 50%;
     border: 3px solid #ffc107;
 }
 
-.footer-section {
-    background: linear-gradient(135deg, #0b2c4d, #081f35);
+.isu-item p {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 500;
 }
 
-.footer-bottom {
-    background: rgba(0,0,0,.2);
+.isu-item.active {
+    transform: translateX(8px);
+}
+
+.isu-item.active img {
+    border-color: #fff;
+    box-shadow: 0 0 0 4px rgba(255, 193, 7, 0.5);
+}
+
+.isu-item.active p {
+    font-weight: 600;
+}
+
+footer {
+    background: #0b2c4d;
     font-size: 14px;
 }
