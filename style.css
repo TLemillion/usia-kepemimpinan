@@ -78,59 +78,70 @@ footer {
     background: #f8f9fa;
 }
 
-.about-card {
+/* About Modern Icon Grid */
+.about-section {
+    background: #f8f9fa;
+}
+
+.about-box {
     background: #ffffff;
-    border-radius: 20px;
-    padding: 35px 30px;
-    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+    border-radius: 18px;
+    padding: 30px 20px;
+    text-align: center;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.08);
     transition: 0.3s;
+    height: 100%;
 }
 
-.about-card:hover {
-    transform: translateY(-6px);
+.about-box:hover {
+    transform: translateY(-8px);
 }
 
-.about-icon {
-    font-size: 70px;
+.about-box i {
+    font-size: 48px;
     color: #0b2c4d;
+    margin-bottom: 15px;
 }
 
-.about-list {
-    list-style: none;
-    padding: 0;
+.about-box h6 {
+    font-weight: 600;
+    color: #6c757d;
+    margin-bottom: 5px;
+    text-transform: uppercase;
+    font-size: 13px;
+}
+
+.about-box p {
+    font-weight: 600;
+    color: #0b2c4d;
     margin: 0;
-}
-
-.about-list li {
-    display: flex;
-    align-items: center;
-    gap: 15px;
-    padding: 12px 0;
-    border-bottom: 1px solid #eee;
     font-size: 16px;
 }
 
-.about-list li:last-child {
-    border-bottom: none;
+.about-box.highlight {
+    background: linear-gradient(135deg, #0b2c4d, #081f35);
 }
 
-.about-list i {
-    font-size: 20px;
+.about-box.highlight i,
+.about-box.highlight p {
     color: #ffc107;
-    min-width: 24px;
 }
 
-/* Responsive */
+.about-box.highlight h6 {
+    color: #e9ecef;
+}
+
+/* Mobile */
 @media (max-width: 576px) {
-    .about-card {
-        padding: 25px 20px;
+    .about-box {
+        padding: 25px 18px;
     }
 
-    .about-icon {
-        font-size: 55px;
+    .about-box i {
+        font-size: 40px;
     }
 
-    .about-list li {
-        font-size: 14px;
+    .about-box p {
+        font-size: 15px;
     }
 }
