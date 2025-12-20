@@ -7,7 +7,7 @@ body {
 }
 
 .navbar {
-    background: rgba(11, 44, 77, 0.9);
+    background: rgba(11, 44, 77, 0.95);
 }
 
 .hero-section {
@@ -26,7 +26,7 @@ body {
 }
 
 .materi-card:hover {
-    transform: translateY(-12px);
+    transform: translateY(-10px);
 }
 
 .materi-card img {
@@ -44,32 +44,32 @@ body {
     font-weight: 600;
 }
 
-.isu-section {
+/* FOOTER FINAL */
+.footer-final {
     background: linear-gradient(135deg, #0b2c4d, #081f35);
+    padding: 40px 0;
+    color: #fff;
+    border-top: 4px solid #ffc107;
 }
 
-.isu-item {
-    background: rgba(255, 255, 255, 0.08);
-    padding: 15px 20px;
-    border-radius: 50px;
-    gap: 15px;
-    transition: 0.3s;
-}
-
-.isu-item:hover {
-    background: rgba(255, 255, 255, 0.15);
-    transform: translateY(-4px);
-}
-
-.isu-item img {
-    width: 120px;
-    height: 120px;
-    object-fit: cover;
-    border-radius: 50%;
-    border: 3px solid #ffc107;
-}
-
-footer {
-    background: #0b2c4d;
+.footer-final p {
+    margin-bottom: 6px;
     font-size: 14px;
+}
+
+.footer-final i {
+    color: #ffc107;
+    margin-right: 6px;
+}
+
+.footer-left span {
+    font-size: 13px;
+    opacity: 0.8;
+}
+
+.footer-divider {
+    width: 2px;
+    height: 120px;
+    background: linear-gradient(to bottom, transparent, #ffc107, transparent);
+    margin: auto;
 }
